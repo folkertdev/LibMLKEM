@@ -489,26 +489,26 @@ mod tests {
         println!("END");
     }
 
-//    #[test]
-//    fn test_montgomery_reduce() {
-//        for a in -MRB..=MRB {
-//            let u_rod = montgomery_reduce_rod(a);
-//            let u_mike = montgomery_reduce_mike(a);
+    //    #[test]
+    //    fn test_montgomery_reduce() {
+    //        for a in -MRB..=MRB {
+    //            let u_rod = montgomery_reduce_rod(a);
+    //            let u_mike = montgomery_reduce_mike(a);
 
-//	    // Normalize results to 0 .. Q
-//            let urq = if u_rod >= 0 {u_rod} else {u_rod + Q as i16};
-//            let umq = if u_mike >= 0 {u_mike} else {u_mike + Q as i16};
+    //	    // Normalize results to 0 .. Q
+    //            let urq = if u_rod >= 0 {u_rod} else {u_rod + Q as i16};
+    //            let umq = if u_mike >= 0 {u_mike} else {u_mike + Q as i16};
 
-//            assert!((u_rod as i32) > -Q && (u_rod as i32) < Q);
-//            assert!((u_mike as i32) > -Q && (u_mike as i32) < Q);
+    //            assert!((u_rod as i32) > -Q && (u_rod as i32) < Q);
+    //            assert!((u_mike as i32) > -Q && (u_mike as i32) < Q);
 
-//            if urq != umq
-//	    {
-//               println!("input {} rod {}, mike {}", a, urq, umq);
-//	    }
-//            assert!(urq == umq);
-//        }
-//    }
+    //            if urq != umq
+    //	    {
+    //               println!("input {} rod {}, mike {}", a, urq, umq);
+    //	    }
+    //            assert!(urq == umq);
+    //        }
+    //    }
 
     // Run with "cargo test -- --nocapture" to see the output of this one
     #[test]
